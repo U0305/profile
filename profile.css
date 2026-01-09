@@ -1,0 +1,19 @@
+.site-header {
+background-color:lightblue;
+color:white;
+padding:20px;
+}
+
+.main-content {
+background-color: white;
+padding:20px;
+color:black;
+height:450px;
+}
+
+.site-footer {
+background-color:lightgrey;
+color:grey;
+padding:10px;
+text-align: center;
+}
